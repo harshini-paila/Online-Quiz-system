@@ -1,0 +1,6 @@
+harshini|General Knowledge|5|5|100.00
+harshini|C++ Programming|5|5|100.00
+harshini|Mixed|10|10|100.00
+priya|General Knowledge|3|5|60.00
+priya|C++ Programming|2|5|40.00
+priya|Mixed|5|10|50.00
